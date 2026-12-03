@@ -5,13 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>你好包子饅頭店｜內壢後站手工包子饅頭</title>
   <meta name="description" content="你好包子饅頭店位於中壢內壢後站，永福路與榮安十三街口附近。每日手工現包現蒸鮮肉包、竹筍包、高麗菜包、各式饅頭與花捲，早上六點開賣，賣完為止，週日公休。">
+  <link rel="canonical" href="https://nihao-baozi.neili.workers.dev/">
+  <meta name="theme-color" content="#ffe234">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="你好包子饅頭店">
+  <meta property="og:title" content="你好包子饅頭店｜內壢後站手工包子饅頭">
+  <meta property="og:description" content="手工現包現蒸的鮮肉包、竹筍包、各式饅頭花捲。早上 6 點開賣，賣完為止，週日公休。">
+  <meta property="og:url" content="https://nihao-baozi.neili.workers.dev/">
+  <meta property="og:image" content="https://nihao-baozi.neili.workers.dev/images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&amp;display=swap&amp;text=%E4%BB%8A%E4%BD%A0%E5%80%91%E5%8C%85%E5%90%83%E5%96%AE%E5%9B%9E%E5%A0%85%E5%A5%BD%E5%AD%90%E5%AE%B6%E5%BA%97%E6%80%8E%E6%88%91%E6%8B%9B%E6%8C%81%E6%8E%A8%E6%97%A5%E6%9C%80%E6%A5%AD%E7%87%9F%E7%89%8C%E7%9A%84%E7%9C%8B%E7%AB%B9%E7%AD%8D%E8%8F%9C%E8%96%A6%E8%A8%8A%E8%AA%8D%E8%B2%B7%E8%B3%87%E9%A0%AD%E9%A5%85%E9%BA%BC%E9%BB%9E%EF%BC%8C%EF%BD%9C" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥟</text></svg>">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "你好包子饅頭店",
+    "url": "https://nihao-baozi.neili.workers.dev/",
+    "image": "https://nihao-baozi.neili.workers.dev/images/og.png",
+    "description": "內壢後站手工包子饅頭店，每日現包現蒸，賣完為止。",
+    "servesCuisine": "包子、饅頭、花捲",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "榮安十三街309號",
+      "addressLocality": "中壢區",
+      "addressRegion": "桃園市",
+      "addressCountry": "TW"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "06:00",
+      "closes": "12:00"
+    }]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#menu">跳到菜單</a>
 
   <header class="site-header">
     <div class="wrap header-inner">
@@ -20,6 +58,7 @@
         <a href="#menu">菜單</a>
         <a href="#dots">點點辨識</a>
         <a href="#about">特色</a>
+        <a href="#tips">吃法</a>
         <a href="#visit">營業資訊</a>
       </nav>
     </div>
@@ -31,8 +70,9 @@
       <div class="wrap hero-inner">
         <div class="hero-text">
           <p class="eyebrow">內壢後站・在地早餐好味道</p>
+          <p class="status" id="status" hidden><span class="status-dot"></span><span id="status-text"></span></p>
           <h1>你好<br>包子饅頭店</h1>
-          <p class="lead">完全手工製作，<strong>現包、現蒸</strong>。<br>每天清晨六點開賣，賣完就得明天請早！</p>
+          <p class="lead">完全手工製作，<strong>現包、現蒸</strong>。<br>週一到週六清晨六點開賣，賣完就得明天請早！</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#menu">看今日菜單</a>
             <a class="btn btn-ghost" href="#visit">怎麼去</a>
@@ -97,7 +137,7 @@
 
         <details class="menu-photo">
           <summary>查看店內菜單原圖</summary>
-          <img src="images/menu.jpg" alt="你好包子饅頭店店內黃色菜單看板，列出包子與饅頭品項" loading="lazy">
+          <img src="images/menu.jpg" width="1080" height="691" decoding="async" alt="你好包子饅頭店店內黃色菜單看板，列出包子與饅頭品項" loading="lazy">
         </details>
       </div>
     </section>
@@ -146,22 +186,54 @@
       </div>
     </section>
 
+
+    <!-- Tips -->
+    <section id="tips" class="section">
+      <div class="wrap">
+        <h2 class="section-title">買回家怎麼吃最好吃</h2>
+        <p class="section-sub">一次多買幾顆也不怕，照著做就像剛出爐</p>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <span class="tip-num">1</span>
+            <h3>當天吃</h3>
+            <p>放室溫、避免悶在塑膠袋裡，趁新鮮盡快吃完最美味。</p>
+          </div>
+          <div class="tip-card">
+            <span class="tip-num">2</span>
+            <h3>隔天以上</h3>
+            <p>放涼後一顆顆用袋子裝好、擠出空氣，放進<b>冷凍</b>保存，鎖住麵皮口感。</p>
+          </div>
+          <div class="tip-card">
+            <span class="tip-num">3</span>
+            <h3>蒸熱再吃</h3>
+            <p>冷凍的不用退冰，電鍋外鍋放約半杯水，蒸到開關跳起再燜一下即可。</p>
+          </div>
+          <div class="tip-card">
+            <span class="tip-num">4</span>
+            <h3>微波也可以</h3>
+            <p>表面噴一點水、蓋上微波蓋，分段加熱避免麵皮變硬。</p>
+          </div>
+        </div>
+        <p class="fine-center">※ 店門口也貼有吃法說明，購買時可以參考。</p>
+      </div>
+    </section>
+
     <!-- Visit -->
     <section id="visit" class="section section-alt">
       <div class="wrap visit-grid">
         <div class="visit-info">
           <h2 class="section-title left">營業資訊</h2>
           <dl class="info-list">
-            <div><dt>地點</dt><dd>桃園市中壢區・內壢後站<br>永福路與榮安十三街交叉口附近</dd></div>
+            <div><dt>地址</dt><dd>桃園市中壢區榮安十三街309號<br><small>內壢後站一帶，近永福路與榮安十三街口</small></dd></div>
             <div><dt>營業時間</dt><dd>週一至週六 06:00 起，售完為止<br><small>通常中午前賣完</small></dd></div>
             <div><dt>公休</dt><dd>每週日</dd></div>
           </dl>
           <p class="tip">💡 小提醒：週日公休，想在週日吃的話，週六記得多帶幾顆回家。每天早上排隊人潮多，建議早點來！</p>
-          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E4%BD%A0%E5%A5%BD%E5%8C%85%E5%AD%90%E9%A5%85%E9%A0%AD%E5%BA%97+%E5%85%A7%E5%A3%A2">用 Google 地圖導航</a>
+          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%A6%AE%E5%AE%8913%E8%A1%97309%E8%99%9F">用 Google 地圖導航</a>
         </div>
         <div class="map">
-          <iframe title="你好包子饅頭店位置地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-            src="https://maps.google.com/maps?q=%E4%BD%A0%E5%A5%BD%E5%8C%85%E5%AD%90%E9%A5%85%E9%A0%AD%E5%BA%97%20%E4%B8%AD%E5%A3%A2%E5%85%A7%E5%A3%A2&z=16&output=embed"></iframe>
+          <iframe allowfullscreen title="你好包子饅頭店位置地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%A6%AE%E5%AE%8913%E8%A1%97309%E8%99%9F&z=17&output=embed"></iframe>
         </div>
       </div>
     </section>
@@ -170,10 +242,31 @@
   <footer class="site-footer">
     <div class="wrap">
       <p class="brand">你好<span>包子饅頭</span></p>
-      <p>桃園市中壢區內壢後站・永福路與榮安十三街口附近</p>
+      <p>桃園市中壢區榮安十三街309號（內壢後站）</p>
       <p class="fine">營業時間及品項如有異動，以店家現場公告為準。</p>
     </div>
   </footer>
 
+  <nav class="action-bar" aria-label="快速操作">
+    <a href="#menu">📋 看菜單</a>
+    <a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%A6%AE%E5%AE%8913%E8%A1%97309%E8%99%9F">📍 導航過去</a>
+  </nav>
+
+  <script>
+    // 依台灣時間顯示營業狀態（週一至週六 06:00 開賣、售完為止，週日公休）
+    (function () {
+      var el = document.getElementById('status'), txt = document.getElementById('status-text');
+      if (!el || !window.Intl) return;
+      var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Taipei', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+      var get = function (t) { return (parts.find(function (p) { return p.type === t; }) || {}).value; };
+      var day = get('weekday'), h = parseInt(get('hour'), 10);
+      var state, msg;
+      if (day === 'Sun') { state = 'closed'; msg = '今天週日公休，週一早上 06:00 見！'; }
+      else if (h < 6) { state = 'soon'; msg = '今天 06:00 開賣'; }
+      else if (h < 12) { state = 'open'; msg = '營業中・售完為止'; }
+      else { state = 'closed'; msg = day === 'Sat' ? '今天可能已售完，週一 06:00 見' : '今天可能已售完，明天 06:00 請早'; }
+      el.dataset.state = state; txt.textContent = msg; el.hidden = false;
+    })();
+  </script>
 </body>
 </html>
